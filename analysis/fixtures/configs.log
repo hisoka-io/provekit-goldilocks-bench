@@ -1,0 +1,2 @@
+PGB slots field=f nv=10 cs0:q=100:rate=0.250000:pow=9.5000:regime=Johnson { slack: 0.02 } cs1:q=90:rate=0.250000:pow=10.0000:regime=Johnson { slack: 0.02 }
+PGB config field=f nv=10 target=128 valid=true rounds=2 min_analytic=118.0000 privacy=190.4160 code_switch=[118.5000,118.0000] sumcheck=[160.0000,155.5000] basecase_sumcheck=170.0000 basecase_gamma=170.0000

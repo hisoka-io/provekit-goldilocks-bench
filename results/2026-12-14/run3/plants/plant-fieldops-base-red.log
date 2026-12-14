@@ -1,0 +1,11 @@
+missing row:
+  | BN254 Fr mulmod | 3,000 | 2.00 |
+got:
+  | operation | test gas | per multiplication, (test - empty) / 1000 |
+  |---|---:|---:|
+  | BN254 Fr mulmod | 3,000 | 3.00 |
+  | Goldilocks Fp mulmod | 2,000 | 2.00 |
+  | Goldilocks Fp3 mul (schoolbook, x^3 = 2) | 26,000 | 26.00 |
+  | empty loop | 1,000 | |
+  
+  Fp3 / BN254 ratio: 12.50

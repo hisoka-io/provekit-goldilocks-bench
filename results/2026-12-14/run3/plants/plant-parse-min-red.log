@@ -1,0 +1,10 @@
+missing row:
+  | f | 10 | 2 | 118.50 + 9.50 = 128.00 (100); 118.00 + 10.00 = 128.00 (90) | 155.50 | 190.42 |
+got:
+  | field | witness 2^nv | rounds | code-switch slots: analytic + PoW (queries) | min sumcheck analytic | privacy bits |
+  |---|---:|---:|---|---:|---:|
+  | f | 10 | 2 | 118.50 + 9.50 = 128.00 (100); 118.00 + 10.00 = 128.00 (90) | 170.00 | 190.42 |
+  
+  | field | witness 2^nv | runs | prove ms min / median / max | verify ms median | proof bytes min / max (NARG + hints) |
+  |---|---:|---:|---|---:|---|
+  | f | 10 | 3 | 10.0 / 11.0 / 30.0 | 2.0 | 100 / 200 (NARG 50) |

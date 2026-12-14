@@ -1,0 +1,18 @@
+provekit-goldilocks-bench
+Copyright (c) 2026 the provekit-goldilocks-bench authors. Licensed under MIT OR Apache-2.0 (see LICENSE).
+
+This repository measures, and does not vendor, the following works. scripts/run.sh fetches ProveKit at a pinned
+commit and copies one test file of this repository (probe/goldilocks_probe.rs) into the fetched checkout; nothing
+upstream is modified.
+
+- ProveKit (World Foundation), https://github.com/worldfnd/provekit, commit 5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f.
+  MIT License, Copyright (c) 2026 World Foundation. probe/goldilocks_probe.rs calls its public fixture harness
+  (provekit-fixtures: squaring_chain, prove_setup, time_prove_core) and its scheme builders, and follows the shape of
+  its own profiling test tooling/provekit-fixtures/tests/profile.rs.
+- whir (Gal Arnon, Alessandro Chiesa, Giacomo Fenzi, Eylon Yogev, and contributors), https://github.com/worldfnd/whir,
+  commit d2b16529d0a4fad4f53d088281e9062898d35f5b (the commit ProveKit pins), MIT OR Apache-2.0. The probe reads its
+  public configuration accessors. evm/src/FieldOps.sol multiplies in the cubic extension Fp[x]/(x^3 - 2) over
+  p = 2^64 - 2^32 + 1, the extension whir defines as Field64_3 (src/algebra/fields.rs).
+- Noir (Aztec Labs and contributors), https://github.com/noir-lang/noir, tag v1.0.0-beta.26
+  (40d6574f851d926f93e0c3a271bac3e6e82ac905), MIT OR Apache-2.0: read only, for its field features.
+- Foundry (forge) and solc 0.8.30: build and test tools, run as external programs.

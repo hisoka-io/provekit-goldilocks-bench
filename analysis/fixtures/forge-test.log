@@ -1,0 +1,4 @@
+[PASS] test_gas_bn254() (gas: 3000)
+[PASS] test_gas_empty() (gas: 1000)
+[PASS] test_gas_gl1() (gas: 2000)
+[PASS] test_gas_gl3() (gas: 26000)

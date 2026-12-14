@@ -1,0 +1,117 @@
+ 04:26:00 up 27 min,  1 user,  load average: 14.06, 27.06, 17.17
+warning: unused import: `DependencyInfo`
+ --> provekit/backend/bn254/src/witness/witness_builder.rs:8:17
+  |
+8 |                 DependencyInfo, LayerScheduler, LayeredWitnessBuilders, SplitError,
+  |                 ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `provekit-backend-bn254` (lib) generated 1 warning (run `cargo fix --lib -p provekit-backend-bn254` to apply 1 suggestion)
+warning: constant `GOLDILOCKS_MODULUS` is never used
+  --> provekit/backend/goldilocks/src/bytes.rs:14:7
+   |
+14 | const GOLDILOCKS_MODULUS: u64 = 0xffff_ffff_0000_0001;
+   |       ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `bytes_to_field` is never used
+  --> provekit/backend/goldilocks/src/bytes.rs:38:15
+   |
+38 | pub(crate) fn bytes_to_field(bytes: &[u8]) -> Field64_3 {
+   |               ^^^^^^^^^^^^^^
+
+warning: `provekit-backend-goldilocks` (lib) generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 0.20s
+     Running tests/goldilocks_probe.rs (<work>/target/release/deps/goldilocks_probe-79eddb793dc149e9)
+
+running 1 test
+PGB prove field=goldilocks-BF nv=14 rep=0 prove_ms=63.134 verify_ms=13.409 narg=22320 hints=210648 total=232968
+PGB prove field=goldilocks-BF nv=14 rep=1 prove_ms=59.827 verify_ms=14.145 narg=22320 hints=209624 total=231944
+PGB prove field=goldilocks-BF nv=14 rep=2 prove_ms=60.535 verify_ms=13.575 narg=22320 hints=209368 total=231688
+PGB prove field=goldilocks-BF nv=14 rep=3 prove_ms=63.349 verify_ms=11.222 narg=22320 hints=208600 total=230920
+PGB prove field=goldilocks-BF nv=14 rep=4 prove_ms=59.078 verify_ms=13.538 narg=22320 hints=209688 total=232008
+PGB prove field=goldilocks-EF nv=14 rep=0 prove_ms=67.945 verify_ms=13.886 narg=22320 hints=227160 total=249480
+PGB prove field=goldilocks-EF nv=14 rep=1 prove_ms=63.596 verify_ms=13.186 narg=22320 hints=226616 total=248936
+PGB prove field=goldilocks-EF nv=14 rep=2 prove_ms=64.576 verify_ms=14.296 narg=22320 hints=226360 total=248680
+PGB prove field=goldilocks-EF nv=14 rep=3 prove_ms=64.118 verify_ms=13.288 narg=22320 hints=226360 total=248680
+PGB prove field=goldilocks-EF nv=14 rep=4 prove_ms=63.353 verify_ms=13.001 narg=22320 hints=227288 total=249608
+PGB prove field=bn254 nv=14 rep=0 prove_ms=72.405 verify_ms=13.289 narg=29192 hints=264936 total=294128
+PGB prove field=bn254 nv=14 rep=1 prove_ms=67.697 verify_ms=13.448 narg=29192 hints=267304 total=296496
+PGB prove field=bn254 nv=14 rep=2 prove_ms=70.957 verify_ms=12.754 narg=29192 hints=267624 total=296816
+PGB prove field=bn254 nv=14 rep=3 prove_ms=65.061 verify_ms=11.027 narg=29192 hints=266120 total=295312
+PGB prove field=bn254 nv=14 rep=4 prove_ms=63.586 verify_ms=12.261 narg=29192 hints=268104 total=297296
+PGB prove field=goldilocks-BF nv=16 rep=0 prove_ms=101.868 verify_ms=21.123 narg=24104 hints=262272 total=286376
+PGB prove field=goldilocks-BF nv=16 rep=1 prove_ms=95.377 verify_ms=23.148 narg=24104 hints=263584 total=287688
+PGB prove field=goldilocks-BF nv=16 rep=2 prove_ms=94.464 verify_ms=19.629 narg=24104 hints=262848 total=286952
+PGB prove field=goldilocks-BF nv=16 rep=3 prove_ms=95.745 verify_ms=19.665 narg=24104 hints=264960 total=289064
+PGB prove field=goldilocks-BF nv=16 rep=4 prove_ms=95.605 verify_ms=20.699 narg=24104 hints=265728 total=289832
+PGB prove field=goldilocks-EF nv=16 rep=0 prove_ms=116.020 verify_ms=22.360 narg=24104 hints=280544 total=304648
+PGB prove field=goldilocks-EF nv=16 rep=1 prove_ms=107.532 verify_ms=21.732 narg=24104 hints=281376 total=305480
+PGB prove field=goldilocks-EF nv=16 rep=2 prove_ms=107.764 verify_ms=21.519 narg=24104 hints=281088 total=305192
+PGB prove field=goldilocks-EF nv=16 rep=3 prove_ms=114.385 verify_ms=21.117 narg=24104 hints=280224 total=304328
+PGB prove field=goldilocks-EF nv=16 rep=4 prove_ms=114.139 verify_ms=21.733 narg=24104 hints=281248 total=305352
+PGB prove field=bn254 nv=16 rep=0 prove_ms=106.372 verify_ms=17.848 narg=31952 hints=335744 total=367696
+PGB prove field=bn254 nv=16 rep=1 prove_ms=108.539 verify_ms=16.552 narg=31952 hints=335040 total=366992
+PGB prove field=bn254 nv=16 rep=2 prove_ms=93.784 verify_ms=18.698 narg=31952 hints=335264 total=367216
+PGB prove field=bn254 nv=16 rep=3 prove_ms=104.713 verify_ms=17.868 narg=31952 hints=332864 total=364816
+PGB prove field=bn254 nv=16 rep=4 prove_ms=109.950 verify_ms=17.232 narg=31952 hints=333760 total=365712
+PGB prove field=goldilocks-BF nv=18 rep=0 prove_ms=182.624 verify_ms=43.791 narg=26272 hints=316888 total=343160
+PGB prove field=goldilocks-BF nv=18 rep=1 prove_ms=174.809 verify_ms=41.518 narg=26272 hints=317304 total=343576
+PGB prove field=goldilocks-BF nv=18 rep=2 prove_ms=176.981 verify_ms=42.659 narg=26272 hints=317688 total=343960
+PGB prove field=goldilocks-BF nv=18 rep=3 prove_ms=177.598 verify_ms=44.117 narg=26272 hints=318744 total=345016
+PGB prove field=goldilocks-BF nv=18 rep=4 prove_ms=166.795 verify_ms=50.086 narg=26272 hints=318840 total=345112
+PGB prove field=goldilocks-EF nv=18 rep=0 prove_ms=228.183 verify_ms=44.566 narg=26272 hints=333016 total=359288
+PGB prove field=goldilocks-EF nv=18 rep=1 prove_ms=220.597 verify_ms=42.792 narg=26272 hints=335128 total=361400
+PGB prove field=goldilocks-EF nv=18 rep=2 prove_ms=212.689 verify_ms=43.244 narg=26272 hints=333368 total=359640
+PGB prove field=goldilocks-EF nv=18 rep=3 prove_ms=219.079 verify_ms=56.175 narg=26272 hints=333528 total=359800
+PGB prove field=goldilocks-EF nv=18 rep=4 prove_ms=555.713 verify_ms=53.548 narg=26272 hints=333048 total=359320
+PGB prove field=bn254 nv=18 rep=0 prove_ms=571.837 verify_ms=39.396 narg=35064 hints=387288 total=422352
+PGB prove field=bn254 nv=18 rep=1 prove_ms=534.391 verify_ms=67.203 narg=35064 hints=388408 total=423472
+PGB prove field=bn254 nv=18 rep=2 prove_ms=466.277 verify_ms=60.111 narg=35064 hints=387800 total=422864
+PGB prove field=bn254 nv=18 rep=3 prove_ms=211.677 verify_ms=95.756 narg=35064 hints=388056 total=423120
+PGB prove field=bn254 nv=18 rep=4 prove_ms=402.077 verify_ms=62.329 narg=35064 hints=390776 total=425840
+PGB prove field=goldilocks-BF nv=20 rep=0 prove_ms=935.433 verify_ms=186.134 narg=26992 hints=341384 total=368376
+PGB prove field=goldilocks-BF nv=20 rep=1 prove_ms=934.347 verify_ms=200.726 narg=26992 hints=340712 total=367704
+PGB prove field=goldilocks-BF nv=20 rep=2 prove_ms=1043.118 verify_ms=187.805 narg=26992 hints=340872 total=367864
+PGB prove field=goldilocks-BF nv=20 rep=3 prove_ms=1054.486 verify_ms=261.560 narg=26992 hints=339720 total=366712
+PGB prove field=goldilocks-BF nv=20 rep=4 prove_ms=1067.999 verify_ms=280.685 narg=26992 hints=339784 total=366776
+PGB prove field=goldilocks-EF nv=20 rep=0 prove_ms=3818.825 verify_ms=631.016 narg=26992 hints=356904 total=383896
+PGB prove field=goldilocks-EF nv=20 rep=1 prove_ms=4172.702 verify_ms=801.134 narg=26992 hints=356520 total=383512
+PGB prove field=goldilocks-EF nv=20 rep=2 prove_ms=4027.982 verify_ms=634.788 narg=26992 hints=355656 total=382648
+PGB prove field=goldilocks-EF nv=20 rep=3 prove_ms=3385.276 verify_ms=505.371 narg=26992 hints=355176 total=382168
+PGB prove field=goldilocks-EF nv=20 rep=4 prove_ms=2719.423 verify_ms=317.286 narg=26992 hints=357480 total=384472
+PGB prove field=bn254 nv=20 rep=0 prove_ms=2379.869 verify_ms=306.933 narg=35768 hints=415832 total=451600
+PGB prove field=bn254 nv=20 rep=1 prove_ms=2252.674 verify_ms=316.177 narg=35768 hints=415032 total=450800
+PGB prove field=bn254 nv=20 rep=2 prove_ms=1998.118 verify_ms=229.093 narg=35768 hints=416472 total=452240
+PGB prove field=bn254 nv=20 rep=3 prove_ms=1650.084 verify_ms=335.150 narg=35768 hints=414744 total=450512
+PGB prove field=bn254 nv=20 rep=4 prove_ms=2337.594 verify_ms=265.740 narg=35768 hints=416408 total=452176
+test pgb_prove ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 54.52s
+
+	Command being timed: "<runner> cargo test -p provekit-fixtures --release --test goldilocks_probe pgb_prove -- --ignored --nocapture"
+	User time (seconds): 66.53
+	System time (seconds): 12.28
+	Percent of CPU this job got: 114%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 965172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1903927
+	Voluntary context switches: 250757
+	Involuntary context switches: 561474
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+ 04:27:09 up 29 min,  1 user,  load average: 36.89, 29.97, 18.82
